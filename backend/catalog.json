@@ -1,0 +1,19 @@
+{
+  "items": [
+    {"id": "bread-1", "name": "Whole Wheat Bread", "category": "groceries", "price": 2.99, "brand": "Baker's Best", "size": "1 loaf", "units": "each", "tags": ["vegan"]},
+    {"id": "eggs-1", "name": "Large Eggs (12)", "category": "groceries", "price": 3.49, "brand": "FarmFresh", "size": "12", "units": "count" , "tags": []},
+    {"id": "milk-1", "name": "Whole Milk", "category": "groceries", "price": 4.29, "brand": "DairyPure", "size": "1L", "units": "bottle", "tags": []},
+    {"id": "pb-1", "name": "Peanut Butter", "category": "groceries", "price": 5.49, "brand": "Nutty", "size": "16oz", "units": "jar", "tags": ["vegan"]},
+    {"id": "jelly-1", "name": "Grape Jelly", "category": "groceries", "price": 3.99, "brand": "SweetSpread", "size": "12oz", "units": "jar", "tags": []},
+    {"id": "pasta-1", "name": "Spaghetti Pasta", "category": "groceries", "price": 2.5, "brand": "PastaCo", "size": "500g", "units": "pack", "tags": ["vegan"]},
+    {"id": "sauce-1", "name": "Tomato Pasta Sauce", "category": "groceries", "price": 3.75, "brand": "Saucy", "size": "24oz", "units": "jar", "tags": []},
+    {"id": "cheese-1", "name": "Cheddar Cheese", "category": "groceries", "price": 4.99, "brand": "Cheesy", "size": "8oz", "units": "pack", "tags": []},
+    {"id": "apples-1", "name": "Red Apples (4)", "category": "groceries", "price": 3.0, "brand": "Orchard", "size": "4", "units": "count", "tags": ["vegan"]},
+    {"id": "bananas-1", "name": "Bananas (6)", "category": "groceries", "price": 1.99, "brand": "Tropics", "size": "6", "units": "count", "tags": ["vegan"]},
+    {"id": "chips-1", "name": "Potato Chips", "category": "snacks", "price": 2.49, "brand": "Crisp", "size": "200g", "units": "bag", "tags": []},
+    {"id": "yogurt-1", "name": "Greek Yogurt", "category": "groceries", "price": 1.49, "brand": "Yummy", "size": "6oz", "units": "cup", "tags": []},
+    {"id": "sandwich-1", "name": "Chicken Sandwich", "category": "prepared", "price": 6.99, "brand": "DeliCraft", "size": "each", "units": "each", "tags": []},
+    {"id": "pizza-1", "name": "Margherita Pizza", "category": "prepared", "price": 11.99, "brand": "PizzaHub", "size": "medium", "units": "each", "tags": []},
+    {"id": "lettuce-1", "name": "Romaine Lettuce", "category": "groceries", "price": 1.29, "brand": "GreenFarm", "size": "1 head", "units": "each", "tags": ["vegan"]}
+  ]
+}

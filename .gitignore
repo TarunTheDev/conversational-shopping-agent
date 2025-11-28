@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# LiveKit server binary (download separately)
+livekit-server.exe
+livekit-server
